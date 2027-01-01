@@ -1,0 +1,22 @@
+{
+  "qwen": {
+    "label": "通义千问 · 百炼北京",
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "options": {"enable_thinking": false},
+    "docs": "https://help.aliyun.com/zh/model-studio/get-api-key"
+  },
+  "deepseek": {
+    "label": "DeepSeek",
+    "model": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "options": {"thinking": {"type": "disabled"}},
+    "docs": "https://api-docs.deepseek.com/zh-cn/"
+  },
+  "custom": {
+    "label": "自定义 · Chat Completions",
+    "model": "",
+    "endpoint": "",
+    "options": {}
+  }
+}
